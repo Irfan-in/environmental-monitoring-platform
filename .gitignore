@@ -1,9 +1,9 @@
 # ==============================================================================
-# Integrated Environmental Monitoring Platform - Git Ignore Rules
+# Integrated Environmental Monitoring Platform (IEMP) - Git Ignore Rules
 # ==============================================================================
 
 # ------------------------------------------------------------------------------
-# 1. Flutter & Dart Build Artifacts (Heavy / Generated)
+# Flutter, Dart & Android Build Artifacts
 # ------------------------------------------------------------------------------
 **/build/
 **/.dart_tool/
@@ -12,13 +12,18 @@
 **/.pub-cache/
 **/.pub/
 **/.packages
+**/.gradle/
+**/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
 *.apk
 *.aab
 app.*.symbols
 app.*.map.json
 
 # ------------------------------------------------------------------------------
-# 2. Python Virtual Environments & Bytecode
+# Python Virtual Environments & Bytecode
 # ------------------------------------------------------------------------------
 **/__pycache__/
 *.py[cod]
@@ -30,40 +35,57 @@ app.*.map.json
 .pytest_cache/
 
 # ------------------------------------------------------------------------------
-# 3. SQLite Database Runtime Lock Files
+# SQLite Runtime Databases & Lock Files
 # ------------------------------------------------------------------------------
+*.db
 *.db-wal
 *.db-shm
+*.sqlite3
 *.sqlite3-journal
 
 # ------------------------------------------------------------------------------
-# 4. Android Build & Gradle Artifacts
+# ESP32 / PlatformIO Build Output
 # ------------------------------------------------------------------------------
-**/.gradle/
-**/local.properties
-**/android/app/debug/
-**/android/app/profile/
-**/android/app/release/
+**/.pio/
 
 # ------------------------------------------------------------------------------
-# 5. IDE & OS Generated Files
+# IDE, OS & Environment Files
 # ------------------------------------------------------------------------------
 .idea/
 .vscode/
+.env
+.env.*
 *.iml
 *.ipr
 *.iws
 .DS_Store
 Thumbs.db
 *.log
+*.exe
+*.tmp
+~$*
 
 # ------------------------------------------------------------------------------
-# 6. Temporary Scratch & Transfer Packages
+# Local Documentation, Presentations, Reports & Scratch Workspaces
 # ------------------------------------------------------------------------------
+/*.docx
+/*.pdf
+/*.pptx
+/*.html
+/*.txt
+/*.ps1
+/*.png
+/*.py
+/COLLEGE_*
+/S3_MCA_*
+/S4_*
+/IEMP_*
+/OFFLINE_MESH_*
+environmental_monitoring_platform/COLLEGE_*
+redesign_workspace/
+report_assets/
+extracted_*/
 PHONE_DEMO_PACKAGE/
-all_yes.txt
-accept_licenses.ps1
-*.tmp
 screen_*.png
 phone_screen*.png
-kmeans_clustering_output.png
+emulator_screen.png
